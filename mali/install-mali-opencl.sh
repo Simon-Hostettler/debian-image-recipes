@@ -3,6 +3,7 @@
 # Run as root from this directory.
 set -e
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+apt-get install -y libxcb-dri2-0
 cp "$SCRIPT_DIR/mali_csffw.bin" /lib/firmware/mali_csffw.bin
 dpkg -i "$SCRIPT_DIR/libmali-valhall-g610-g13p0-x11-gbm_1.9-1_arm64.deb"
 
